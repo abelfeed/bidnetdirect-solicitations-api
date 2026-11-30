@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "abelfeed-bidnetdirect"
+version = "0.1.0"
+description = "Python SDK, CLI, and MCP client for US Government Solicitations on BidNet Direct (powered by Abelfeed on Apify)"
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Abelfeed" }]
+requires-python = ">=3.10"
+keywords = ["bidnet", "bidnetdirect", "government-bids", "rfp", "procurement", "govtech", "apify", "mcp"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Topic :: Office/Business",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = ["apify-client>=1.8.0"]
+
+[project.scripts]
+bidnetdirect-fetch = "abelfeed_bidnetdirect.cli:main"
+
+[project.urls]
+Homepage = "https://apify.com/abelfeed/bidnetdirect-solicitations-fast-api"
+Repository = "https://github.com/abelfeed/bidnetdirect-solicitations-api"
+Issues = "https://github.com/abelfeed/bidnetdirect-solicitations-api/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
