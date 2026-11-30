@@ -4,6 +4,7 @@
 [![PyPI](https://img.shields.io/pypi/v/abelfeed-bidnetdirect.svg)](https://pypi.org/project/abelfeed-bidnetdirect/)
 [![Python](https://img.shields.io/pypi/pyversions/abelfeed-bidnetdirect.svg)](https://pypi.org/project/abelfeed-bidnetdirect/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Glama MCP Score](https://glama.ai/mcp/servers/abelfeed/bidnetdirect-solicitations-api/badges/score.svg)](https://glama.ai/mcp/servers/abelfeed/bidnetdirect-solicitations-api)
 
 Open-source Python client, CLI (`bidnetdirect-fetch`), and Model Context Protocol (MCP) manifest for querying Open and Closed US government solicitations (Federal, State & Local, Member Agency) from BidNet Direct.
 
