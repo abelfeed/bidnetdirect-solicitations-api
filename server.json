@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.abelfeed/bidnetdirect-solicitations",
+  "title": "Abelfeed BidNet Direct Government Bids MCP",
+  "description": "US government RFPs and open/closed solicitations from BidNet Direct with ISO dates via Apify.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/abelfeed/bidnetdirect-solicitations-api",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=abelfeed/bidnetdirect-solicitations-fast-api",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token in format: Bearer apify_api_...",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
